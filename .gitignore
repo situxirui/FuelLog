@@ -1,0 +1,18 @@
+# Local builds and signing materials
+*.p12
+*.jks
+*.keystore
+*.pem
+*.key
+signing-password.txt
+local.properties
+*.apk
+*.idsig
+*.zip
+*.db
+*.db-*
+.env
+/work/
+/build/
+/target/
+__pycache__/
