@@ -1,8 +1,12 @@
 # FuelLog · 油耗小记 1.2.0
 
-[下载安装包和源码（v1.2.0）](https://github.com/situxirui/FuelLog/releases/tag/v1.2.0)
+[下载安卓版 APK](https://github.com/situxirui/FuelLog/releases/download/v1.2.0/FuelLog-1.2.0.apk) · [版本说明与源码](https://github.com/situxirui/FuelLog/releases/tag/v1.2.0) · [反馈问题](https://github.com/situxirui/FuelLog/issues) · [参与开发](CONTRIBUTING.md)
 
 FuelLog 是一款在手机本地保存数据的安卓燃油车账本。适用于安卓 8.0 及以上的 64 位 ARM 或 x86_64 系统。没有广告、账号、联网权限或常驻前台服务。
+
+输入加油总金额和升数即可看到每升价格。记录两次加满之间的行程后，可查看百公里油耗。支持多辆车、加油站历史、费用明细、保养提醒和离线备份。
+
+欢迎试用，也欢迎一起开发。可以通过 Issues 分享需求、反馈问题，或通过 Pull Request 提交代码、测试和文档。请用虚构的示例数据说明问题，保护车主隐私。
 
 ## 从 1.0.0 或 1.1.0 更新
 
@@ -52,3 +56,9 @@ FuelLog 使用 Android 原生控件构建界面，通过 SQLite 保存账本，�
 测试脚本 tests/check_apk.py 使用 Unicorn 和 pyelftools 读取成品 APK 内两种架构的原生库，用模拟 JNI 缓冲区执行计算用例。tests/Check.java 覆盖数据合并、删除、防损校验和保养规则。tests/mock 下为 JVM 测试专用的内存替身，模拟两台设备和共享文件访问，未包含在 APK 内。
 
 最终 APK 通过 v2/v3 签名、zipalign 和两种 ABI 的 16 KiB ELF 段对齐检查。主机测试和模拟测试已通过。尚未在 Android 系统或两部实体手机上实际运行，未测量启动时间、帧率、内存或耗电。
+
+## 许可证
+
+Copyright (C) 2026 situxirui
+
+FuelLog 采用 [GNU 通用公共许可证第 3 版](LICENSE)（`GPL-3.0-only`）。欢迎使用、研究、修改和再发布。分发修改版时，请保留适用的版权与许可声明、说明改动，并按许可证向接收者提供对应源码。软件按现状提供，不作担保。
